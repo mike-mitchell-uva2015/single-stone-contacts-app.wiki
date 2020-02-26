@@ -1,4 +1,3 @@
-
 CREATE TABLE `contact` (
   `id` int(11) NOT NULL AUTO_INCREMENT,
   `name` json NOT NULL,
