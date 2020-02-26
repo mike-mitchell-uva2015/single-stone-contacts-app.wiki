@@ -1,4 +1,4 @@
-`
+
 CREATE TABLE `contact` (
   `id` int(11) NOT NULL AUTO_INCREMENT,
   `name` json NOT NULL,
@@ -9,4 +9,3 @@ CREATE TABLE `contact` (
   `updated` timestamp NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
   PRIMARY KEY (`id`)
 );
-`
